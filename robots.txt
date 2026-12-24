@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /owner.html
+Sitemap: https://abdalrhmanharp371-commits.github.io/thanaweya/sitemap.xml
