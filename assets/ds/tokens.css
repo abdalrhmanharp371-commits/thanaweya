@@ -1,0 +1,134 @@
+/* ==========================================================================
+   منصة الثانوية — design tokens (single source of truth)
+   Colour, type scale, spacing, radius, elevation, motion.
+   Dark premium is the default; [data-theme="light"] is the alternative.
+   Everything else in assets/style.css reads from these variables only.
+   ========================================================================== */
+
+:root{
+  color-scheme: dark;
+
+  /* --- surfaces ------------------------------------------------------- */
+  --bg:#070B12;            /* page */
+  --bg-2:#0B111A;          /* alternating band */
+  --ink:#05080D;           /* deepest: footer, CTA */
+  --surface:#0F1723;       /* card */
+  --surface-2:#131D2A;
+  --surface-3:#182231;
+  --surface-4:#111A26;
+  --card:#101926;
+  --paper:#070B12;         /* legacy aliases still used in inline styles */
+  --paper-2:#0B111A;
+
+  /* --- text ----------------------------------------------------------- */
+  --text:#E9EEF6;
+  --text-2:#C2CCD9;
+  --text-3:#A7B3C2;
+  --muted:#8D99A9;
+  --muted-2:#7E8A99;
+
+  /* --- lines ---------------------------------------------------------- */
+  --line:#222E3C;
+  --line-2:#1A2431;
+  --line-gold:#3A4655;
+  --gold-line:#7A6535;
+
+  /* --- brand ---------------------------------------------------------- */
+  --gold:#E3C77E;
+  --gold-soft:#F2DFAE;
+  --gold-ink:#E3C77E;
+  --gold-bg:#18212E;
+  --grad-gold:linear-gradient(160deg,#F0DCA9,#D9B463);
+  --green:#5CB49A;
+  --red:#DB8272;
+  --blue:#8FAFD6;
+
+  /* --- chrome --------------------------------------------------------- */
+  --head:rgba(8,12,19,.86);
+  --tab:rgba(9,14,22,.93);
+  --hover:rgba(255,255,255,.055);
+  --nav-active:rgba(255,255,255,.085);
+  --on-dark:#080C13;
+  --btn-dark-bg:#E9EEF6;
+  --btn-dark-fg:#0A0F18;
+
+  /* --- elevation ------------------------------------------------------ */
+  --sh:0 1px 2px rgba(0,0,0,.45), 0 14px 34px -24px rgba(0,0,0,.9);
+  --sh-lg:0 30px 70px -40px rgba(0,0,0,.95);
+
+  /* --- shape ---------------------------------------------------------- */
+  --r:20px;
+  --r-sm:14px;
+  --r-lg:28px;
+  --r-pill:999px;
+  --max:780px;
+
+  /* --- type ----------------------------------------------------------- */
+  --font-sans:'NSans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --font-head:'NKufi','NSans',sans-serif;
+  --fs-1:12px;
+  --fs-2:13.5px;
+  --fs-3:15px;
+  --fs-4:16px;
+  --fs-5:17px;
+  --fs-6:clamp(19px,5.2vw,21px);
+  --fs-7:clamp(22px,6.2vw,27px);
+  --fs-8:clamp(30px,8.4vw,38px);
+  --lh-body:1.8;
+  --lh-head:1.42;
+
+  /* --- spacing -------------------------------------------------------- */
+  --s-1:4px; --s-2:8px; --s-3:12px; --s-4:16px; --s-5:20px;
+  --s-6:24px; --s-7:32px; --s-8:44px;
+
+  /* --- motion --------------------------------------------------------- */
+  --dur-1:160ms;
+  --dur-2:320ms;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+
+:root[data-theme="light"]{
+  color-scheme: light;
+
+  --bg:#FBF9F4;
+  --bg-2:#F3EEE3;
+  --ink:#0A0F1A;
+  --surface:#FFFFFF;
+  --surface-2:#FDFCF9;
+  --surface-3:#F7F3EA;
+  --surface-4:#FCFAF4;
+  --card:#FFFFFF;
+  --paper:#FBF9F4;
+  --paper-2:#F3EEE3;
+
+  --text:#121820;
+  --text-2:#3B4552;
+  --text-3:#4A5361;
+  --muted:#5D6774;
+  --muted-2:#7A8492;
+
+  --line:#E6E0D3;
+  --line-2:#EDE8DE;
+  --line-gold:#EADFC6;
+  --gold-line:#D9C48C;
+
+  --gold:#B98C2E;
+  --gold-soft:#E9D9AE;
+  --gold-ink:#7E5F1E;
+  --gold-bg:#F7F1E2;
+  --grad-gold:linear-gradient(160deg,#E4C87A,#C9A044);
+  --green:#1D6B57;
+  --red:#A83A2C;
+  --blue:#274B7A;
+
+  --head:rgba(251,249,244,.88);
+  --tab:rgba(255,255,255,.94);
+  --hover:#F0EADC;
+  --nav-active:#EFE7D6;
+  --on-dark:#FBF7EC;
+  --btn-dark-bg:#0A0F1A;
+  --btn-dark-fg:#FBF7EC;
+
+  --sh:0 1px 2px rgba(18,24,32,.04), 0 8px 24px -18px rgba(18,24,32,.25);
+  --sh-lg:0 24px 50px -30px rgba(18,24,32,.4);
+}

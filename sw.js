@@ -1,5 +1,5 @@
-var CACHE = "thanaweya-v1";
-var SHELL = ["index.html","subjects.html","plan.html","bank.html","guidance.html","sources.html","about.html","credits.html","assets/style.css","assets/app.js","assets/plan.js","assets/bank.js","manifest.webmanifest","assets/icon-192.png"];
+var CACHE = "thanaweya-v2";
+var SHELL = ["index.html","subjects.html","plan.html","bank.html","guidance.html","sources.html","about.html","credits.html","assets/style.css","assets/ds/ds.js","assets/app.js","assets/plan.js","assets/bank.js","manifest.webmanifest","assets/icon-192.png"];
 self.addEventListener("install", function(e){
   e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(SHELL);}).then(function(){return self.skipWaiting();}));
 });
